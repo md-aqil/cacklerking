@@ -778,6 +778,20 @@
                 </div>
             </div>
         </section>
+
+        <section class="music-generator" id="music-generator-app">
+            <div class="center_content">
+                <h1 class="music-heading animateElement"><span class="text-outline">Music AI</span><span class="text-inner">Music AI</span></h1>
+                <div class="generator-controls animateElement">
+                    <textarea id="music-prompt" placeholder="Enter a prompt to generate music..."></textarea>
+                    <button id="generate-music-btn" class="launch_app">Generate Music</button>
+                </div>
+                <div id="music-output" class="animateElement">
+                    <audio id="music-player" controls></audio>
+                </div>
+            </div>
+        </section>
+
         <section class="faqs" id="faqsSection">
             <div class="center_content">
                 <div class="repeatText animateElement">
@@ -875,6 +889,7 @@
 <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
 
     <script src="./js/script.js"></script>
+    <script src="./js/music-generator.js"></script>
 
     <script>
         

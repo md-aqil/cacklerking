@@ -7215,3 +7215,95 @@ footer .center_content .bottomPart .copyrightMessage .text-inner .colorChange {
 .mc {
     margin-top:250px;
 }
+
+.music-generator {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #feffaf;
+    position: relative;
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.music-generator .center_content {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    z-index: 1;
+}
+
+.music-generator .generator-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.music-generator #music-prompt {
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+    background-color: #fff;
+    border: 3px solid rgba(0,0,0,1);
+    padding: 17px 36.04px;
+    font-size: 24px;
+    font-family: 'Luckiest Guy', serif;
+    -webkit-text-stroke: 1px rgba(0,0,0,1);
+    color: #000;
+    resize: none;
+}
+
+.music-generator #generate-music-btn {
+    width: 300px;
+    height: 70px;
+    font-size: 27px;
+}
+
+.music-generator #music-output {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.music-heading {
+    font-size: 195px !important;
+    font-weight: 400 !important;
+    color: #fff !important;
+    position: relative !important;
+    text-align: center !important;
+    font-family: 'Luckiest Guy', serif !important;
+}
+
+.music-heading .text-outline {
+    color: #000;
+    position: absolute;
+    -webkit-text-stroke: 6px rgba(0,0,0,1);
+    font-size: 195px;
+    text-align: center;
+    left: 0;
+    right: 0;
+}
+
+.music-heading .text-inner {
+    color: #fff;
+    font-size: 195px;
+    z-index: 1;
+    position: relative;
+    text-align: center;
+}
+
+.music-generator #music-player {
+    width: 100%;
+    border-radius: 15px;
+    border: 3px solid rgba(0,0,0,1);
+}
